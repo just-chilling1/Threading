@@ -176,7 +176,6 @@ export default function DeployAssetPage({
     setProductName(null);
     setCanResume(false);
     setError(null);
-    trainingAd.resetBanner();
   };
 
   const publishSite = async (siteId: string, siteSlug: string) => {
