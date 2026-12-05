@@ -3,7 +3,6 @@ import { Rocket } from "lucide-react";
 import { trainingContent } from "@/config/training.config";
 import {
   trainingCta,
-  trainingPremiumVideos,
   trainingProTips,
   trainingQuickStartChecklist,
   trainingWorkflowSteps,
