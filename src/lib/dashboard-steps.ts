@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { Link2, Megaphone, Rocket, Search, Brain, Radar, BookOpen } from "lucide-react";
+import { Link2, Megaphone, Rocket, Search, Brain, Radar, BookOpen, MessageSquare } from "lucide-react";
 import { isFeatureEnabled } from "@/config/features.config";
 import type { HowItWorksStep } from "@/components/ui/how-it-works";
 
